@@ -649,6 +649,8 @@ void FFMPEGWriter::write(unsigned int length, sample_t* buffer)
 		m_position += length;
 
 		encode();
+
+		m_input_samples = 0;
 	}
 }
 
